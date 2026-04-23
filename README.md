@@ -1,5 +1,6 @@
 # Loan-Approval-Checker
 An interactive web application that evaluates loan eligibility based on financial and employment data.
+ ![Alt text](1.PNG)
 # 🚀 Features
 Input monthly salary, credit score, and employment status
 Instant loan decision:
@@ -21,6 +22,7 @@ Plotly
 pip install streamlit plotly
 streamlit run app.py
 # 📸 Screenshot
+ ![Alt text](2.PNG)
 
 (Add a screenshot here — this massively improves your repo)
 
